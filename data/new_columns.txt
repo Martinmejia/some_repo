@@ -1,0 +1,49 @@
+        float nh4oh_ml %% SAMPLE.nh4oh_ml
+        float naoh_ml %% SAMPLE.naoh_ml
+        float volume_step_ml
+ 
+        float nh4oh_rate_mlmin %% SAMPLE.nh4oh_m
+        float naoh_rate_mlmin %% SAMPLE.naoh_m
+ 
+        float excess_li_pct %% BATCH.excess_li_pct
+        float ph_naoh %% SAMPLE.ph_naoh: TBDDDD
+        float ramp_rate_cmin %% BATCH.ramp1_rate_cmin
+        float t1_c %% SAMPLE.t1_c
+        float t1_h %% SAMPLE.t1_h
+        float t2_c %% SAMPLE.t2_c
+        float t2_h %% SAMPLE.t2_h
+ 
+        float ni_frac %% ANALYSIS_ICP_ELEMENTAL.normalized_ratio_tm where element = Ni
+        float mn_frac %% ANALYSIS_ICP_ELEMENTAL.normalized_ratio_tm where element = Mn
+        float co_frac %% ANALYSIS_ICP_ELEMENTAL.normalized_ratio_tm where element = Co
+        float nb_frac %% ANALYSIS_ICP_ELEMENTAL.normalized_ratio_tm where element = Mg
+        float nb_pct_of_co %% TBD
+        float w_frac %% ANALYSIS_ICP_ELEMENTAL.normalized_ratio_tm where element = Mg
+        float w_pct_of_co %% TBD
+        float mg_frac %% ANALYSIS_ICP_ELEMENTAL.normalized_ratio_tm where element = Mg
+        float mg_pct_of_co %% TBD
+        float tm_total_ml %% TBD transition metal (NMC)
+        float ni_sulfate_ml %% ANALYSIS_ICP_ELEMENTAL
+        float mn_sulfate_ml %% ANALYSIS_ICP_ELEMENTAL
+        float co_sulfate_ml %% ANALYSIS_ICP_ELEMENTAL
+        float mg_sulfate_ml %% ANALYSIS_ICP_ELEMENTAL
+        float nb_sulfate_ml %% ANALYSIS_ICP_ELEMENTAL
+        float w_sulfate_ml %% ANALYSIS_ICP_ELEMENTAL
+ 
+        float xrd_003_104 %% ANALYSIS_XRD_PEAK_RATIO.ratio_003_104
+        float xrd_102_006_over_101 %% ANALYSIS_XRD_PEAK_RATIO.ratio_006_102_over_101
+ 
+        float diffusion_coeff %% ANALYSIS_PALMSENS_CV_DIFFUSION.mean_diffusion_cm2_s
+        float c3_30uvs_charge_mahg %%ANALYSIS_PALMSENS_CV_CAPACITY.c3_30uvs_charge_mahg
+        float c4_50uvs_charge_mahg %%ANALYSIS_PALMSENS_CV_CAPACITY.c4_50uvs_charge_mahg
+        float c5_70uvs_charge_mahg %%ANALYSIS_PALMSENS_CV_CAPACITY.c5_70uvs_charge_mahg
+        float c6_90uvs_charge_mahg %%ANALYSIS_PALMSENS_CV_CAPACITY.c6_90uvs_charge_mahg
+        float c3_30uvs_discharge_mahg %%ANALYSIS_PALMSENS_CV_CAPACITY.c3_30uvs_discharge_mahg
+        float c4_50uvs_discharge_mahg %%ANALYSIS_PALMSENS_CV_CAPACITY.c4_50uvs_discharge_mahg
+        float c5_70uvs_discharge_mahg %%ANALYSIS_PALMSENS_CV_CAPACITY.c5_70uvs_discharge_mahg
+        float c6_90uvs_discharge_mahg %%ANALYSIS_PALMSENS_CV_CAPACITY.c6_90uvs_discharge_mahg
+        float c3_30uvs_ce_mahg %%ANALYSIS_PALMSENS_CV_CAPACITY.c3_30uvs_ce_mahg
+        float c4_50uvs_ce_mahg %%ANALYSIS_PALMSENS_CV_CAPACITY.c4_50uvs_ce_mahg
+        float c5_70uvs_ce_mahg %%ANALYSIS_PALMSENS_CV_CAPACITY.c5_70uvs_ce_mahg
+        float c6_90uvs_ce_mahg %%ANALYSIS_PALMSENS_CV_CAPACITY.c6_90uvs_ce_mahg
+        float rct_ohm %%ANALYSIS_EIS_RCT.rct_ohm
